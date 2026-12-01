@@ -1,0 +1,25 @@
+# Phase 04 독립 WU 감사 — 02-navigation-shortcuts / WU-001 후보 1
+
+**Disposition: `WU_TECHNICAL_NON_ACCEPTANCE`**
+
+모드: `wu_candidate_audit`. 대상은 Lead Engineer의 [구현 후보 1](04_impl_WU-001.md) (SHA-256 `5764dd79e530fdc7b2aaf2230639b583318cf95f60ee2d8d6b59034740a6bfbb`), [후보 파일 목록](04_candidate_WU-001.sha256) (SHA-256 `8d5557756c2d9e1bf9c86eb08fc7622c75c8a14c2efc86fd55dbc6d574e47e38`)과 호스트 `.work/02-navigation-shortcuts/lead-engineer/build-01/first/Ulanzi_opencode-0.2.0.zip` (실측 SHA-256 `1dffea298c6bcd31f8cd04c5676fcd3cd7f389cc058aa7b8a7eeee68559eb74b`)이다. 제품 독립 Git 루트에는 HEAD가 없어 목록 26개와 실제 ZIP 내용으로 식별했다. 첫 Phase 04 판정이다.
+
+근거: 승인 제품 기준 1판, [Conception 1](01_conception.md), [Plan 2](02_plan_attempt-002.md) 및 상속 [Plan 1](02_plan.md), [Plan 2 준비도 판정](02_plan_review_attempt-002.md)과 [사용자 승인 기록](_pipeline_state.json), [Step 2](03_step_WU-001_attempt-002.md) 및 상속 [Step 1](03_step_WU-001.md), [검증 계약 2](03_validation_contract_WU-001_attempt-002.md) 및 상속 [계약 1](03_validation_contract.md), [Step 2 설계 PASS](03_step_audit_WU-001_attempt-002.md), Profile 및 Manual60. Conception/Plan과 Step/계약 해시를 해당 판정의 값과 대조했다. 이 판정은 04의 V1/V2와 관련 구현에 한정한다. V3/05 및 V4/06, Windows/D200H의 키 소비·OpenCode 동작·기존 배치 보존, 배포나 별도 효과 권한은 판정하지 않는다.
+
+## 차단 발견
+
+**P1 — V1의 마지막 `N` 지연 콜백이 새 시퀀스에 간섭할 수 있는 시점에 도착했는지 현 검사가 판별하지 못한다.** 계약 2 V1의 마지막 키 사례 및 Step 2 감사의 첫 닫힘 조건은, 새 입력이 단순히 먼저 보내졌다는 것이 아니라 지연 콜백이 실제로 **다른 활성 요청을 종료할 수 있는 상태에서** 들어왔음을 구별하도록 요구한다. 실제 [fault.cjs:11–14](../../../test/fault.cjs#L11)는 `N` 콜백을 주입 시점 +950 ms로 예약하고, [app.js:32,58–59](../../../plugin/com.ulanzi.opencode.ulanziPlugin/app.js#L32)는 +750 ms에 기존 토큰을 취소하며 정상 회복 입력 `sessions`의 리더 이후 120 ms에 `L`을 예약한다. 따라서 새 입력이 취소 직후 들어오면 통상 지연 콜백까지 남은 약 200 ms 이내에 `L`이 이미 송신·완료될 수 있다. [shortcuts.test.mjs:128–140](../../../test/shortcuts.test.mjs#L128)는 회복 `run`을 보낼 때 지연 표식이 아직 없음을 확인하지만, 이후에는 `L`을 포함한 프레임과 표식의 **존재를 함께** 기다릴 뿐 어느 시점에 다른 요청이 활성 상태였는지 검증하지 않는다. 예를 들어 지연 콜백이 잘못 현재 토큰을 종료하는 구현도 `L` 완료 이후 콜백이 오면 이 검사를 통과할 수 있다. 독립 9/9 통과는 이 공백을 없애지 않는다. 현 후보의 `app.js:17–21,36–40`에는 토큰 보호가 있으며 실제 코드의 간섭 결함을 관찰한 것은 아니다. 빠진 것은 계약이 명시한 반례 판별 증거다.
+
+**닫힘 조건:** 같은 추출 후보 엔트리와 실제 루프백에서 `N`의 주입·시간 초과·처음 `Ctrl+X`만 수신·자식 생존을 구별하고, 이전 콜백의 실제 전달 순간에 새 요청이 활성 상태이며 아직 완료되지 않았음을 관찰한다. 이어서 그 새 입력의 기대 프레임/종료만 정확히 관찰하고 이전 콜백에 의한 중단·추가 프레임·보정·재시도가 없음을 보여야 한다. 지연 시간만 늘리거나 수신 완료와 지연 표식을 순서 없이 대조하는 것으로는 닫히지 않는다. 계약이나 런타임 의미를 바꿀 필요는 없다.
+
+## 다른 필수 근거
+
+- **V1 / R1–R6 — 값·라우팅 및 나머지 실패 경로.** `app.js:3–13,24–63`과 vendored `sdk/ulanziApi.js:79–131`을 대조했다. SDK 응답과 `hotkey`는 별개이며, 실제 송신은 알려진 `run`에 한정된다. 단일 키와 두 키가 하나의 토큰, 같은 OPEN 소켓, 공통 종료를 사용하고 겹친 입력은 큐에 넣지 않는다. 별도 DS-001 기대값을 쓰는 [테스트](../../../test/shortcuts.test.mjs)로 호스트 지정 Node v24.21.0, 제품 루트 cwd, `TEST_PLUGIN`을 독립 추출 경로로 하여 `/home/ubuntu/.local/bin/node --test test/shortcuts.test.mjs`를 실행했다(9/9, 종료 0). 여덟 입력에서 실제 `Ctrl+X → L/M/A/N` 및 `Alt+Up`, `Alt+Down`, `End`, `F2`의 값·순서·수량, 제외/중첩 입력의 무효과를 대조했다. 리더 콜백 오류·예외·기한·SDK 오류, 실제 close의 후속 키 취소, `F2` 콜백 오류에서 취소 진단·초기 0프레임·자식 생존과 다음 독립 입력의 두 프레임을 확인했다. 마지막 `N`도 의도한 주입과 시간 초과, 처음 리더만 수신, 나중 콜백 표식과 새 입력의 프레임 자체는 확인됐다. 단, 위 P1의 동시 활성 조건은 입증하지 않았다. 주입은 Studio 장애나 OS 키 소비의 재현이 아니다.
+- **V2 / R6–R7 — 동일 패키지·버전·복구 기준.** 기존 두 빌드 산출물의 바이트 일치와 양쪽 `SHA256SUMS`를 독립 확인했다(재빌드하지 않음). 지정 ZIP과 [전달 기록](../01-basic-shortcuts/06_delivery.md)의 0.1.0 ZIP 모두 해시와 CRC를 대조했다. 기존 해시는 `e789f70195ed70065b1fea8399c70b525c2be583c4f707c284eafc9b31a8b893`. 새 ZIP의 38개 파일은 중복 없이 정렬되었으며 단일 `com.ulanzi.opencode.ulanziPlugin/` 아래에 있다. 서비스 UUID와 기존 세 액션 선언은 0.1.0 ZIP과 동일하며, 여덟 고유 매핑은 DS-001과 일치한다. D200H/Keypad 선언, 엔트리, 액션별 SVG와 상태 이미지 및 플러그인 아이콘을 확인했다. 패키징된 소스는 후보 목록상의 제품 소스와 일치하고 `ws` 8.23.1의 실제 파일 바이트는 0.1.0과 동일하다. 최초 비교의 `node_modules` 전체 동일 가정은 생성된 내부 `.package-lock.json` 때문에 맞지 않았으며, JSON 대조에서 해당 파일의 차이는 제품 루트 버전뿐이었다. 지정 ZIP의 `manifest.Version`, `package.version`, lock 최상위 `version`, lock `packages[""].version` 실측값은 각각 `0.2.0`이다. [설치·복구 안내](../../../docs/usage.md)는 해시 확인, 기존 위치와 키 기록, Studio 종료, 한 폴더만 교체·되돌리기, 다른 플러그인과 프로필 보존 및 기존 키 재배치 금지를 다루고 있다. 이는 패키징 및 복구 절차 근거이지 실제 복구나 Windows 업그레이드 성공은 아니다.
+- **V3/V4 분리.** `scripts/observe-simulator.mjs:87–125`는 재연결의 `init.activeKeys`를 검증하고 그 상태에서 여덟 개 `run`마다 프레임을 귀속한다. Main의 `simulator-smoke.json`에 같은 ZIP 해시, SDK 핀 `550ab80…` 및 8행/12프레임이 기록되어 있음을 읽었다. 이 개발 자료는 별도 V3 Validator 관찰을 대체하지 않는다. V4의 동일 최종 ZIP 사용자 적용, 빈 키 시험·B→A/B→C 방향 판별, 신규 실제 동작 및 무재배치 회귀 확인은 미실행이다.
+
+## 다음 책임 및 발생·보존
+
+Main/Lead Engineer가 받아들인 설계 내에서 V1 관찰의 판별력을 닫고, 동일한 ZIP을 재사용하는 경우에도 증거가 적용되는 정확한 후보를 식별하여 이 판정을 보존하고 Fresh Inspector 재감사를 요청한다(Profile/Manual60). V1 결손을 05/06에서 대신 수용하지 않는다.
+
+발생: 후보/복구 ZIP과 소스·기존 결과의 읽기, 별도 호스트 `.work/02-navigation-shortcuts/inspector/wu-01/`에 후보 ZIP 추출, 자체 루프백 테스트 실행. 종료 결과를 확인했으며 이 시험의 자식과 루프백 fixture는 남지 않았다. 의존성 설치, 재빌드, 외부 네트워크, 공유 SDK 실행·수정, Windows/기기 접근, 전달, 제품 소스·설정 변경 및 Git 변경/게시는 `NOT_ATTEMPTED`. 독립 관찰을 이 판정에 보존한 뒤 Inspector 추출본만 정리한다. Main은 `.work/02-navigation-shortcuts/lead-engineer/build-01/`의 후보·개발 결과를 후속 후보 대조 및 이 판정 참조 종료까지 보존하고, 중복 실행 자료는 미사용 확인 후 정리한다. `.work/01-basic-shortcuts/lead-engineer/build-01/first/Ulanzi_opencode-0.1.0.zip`은 사용자 복구 사본 확보, 대체/보존 결정 및 참조 종료까지 Main이 유지한다. 공유 `.work/ulanzi-opencode-setup/project-foundation/run-01/sdk/` 역시 Main이 대체 또는 참조 종료까지 유지한다.

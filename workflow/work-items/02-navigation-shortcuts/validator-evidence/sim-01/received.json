@@ -1,0 +1,68 @@
+{
+  "sha256": "1dffea298c6bcd31f8cd04c5676fcd3cd7f389cc058aa7b8a7eeee68559eb74b",
+  "sdk": "550ab80c69285ecf259bd494a7fff767c14f0c0f",
+  "port": 33191,
+  "mode": "simulator sockets, no Windows keystrokes",
+  "rows": [
+    {
+      "placement": {"uuid":"com.ulanzi.ulanzistudio.opencode.sessions","key":"1","actionid":"1"},
+      "run": {"cmd":"run","uuid":"com.ulanzi.ulanzistudio.opencode.sessions","key":"1","actionid":"1","code":0,"param":null},
+      "hotkeys": [
+        {"cmd":"hotkey","uuid":"com.ulanzi.ulanzistudio.opencode","key":"","actionid":"","keylist":"Ctrl+X"},
+        {"cmd":"hotkey","uuid":"com.ulanzi.ulanzistudio.opencode","key":"","actionid":"","keylist":"L"}
+      ]
+    },
+    {
+      "placement": {"uuid":"com.ulanzi.ulanzistudio.opencode.models","key":"2","actionid":"2"},
+      "run": {"cmd":"run","uuid":"com.ulanzi.ulanzistudio.opencode.models","key":"2","actionid":"2","code":0,"param":null},
+      "hotkeys": [
+        {"cmd":"hotkey","uuid":"com.ulanzi.ulanzistudio.opencode","key":"","actionid":"","keylist":"Ctrl+X"},
+        {"cmd":"hotkey","uuid":"com.ulanzi.ulanzistudio.opencode","key":"","actionid":"","keylist":"M"}
+      ]
+    },
+    {
+      "placement": {"uuid":"com.ulanzi.ulanzistudio.opencode.agents","key":"3","actionid":"3"},
+      "run": {"cmd":"run","uuid":"com.ulanzi.ulanzistudio.opencode.agents","key":"3","actionid":"3","code":0,"param":null},
+      "hotkeys": [
+        {"cmd":"hotkey","uuid":"com.ulanzi.ulanzistudio.opencode","key":"","actionid":"","keylist":"Ctrl+X"},
+        {"cmd":"hotkey","uuid":"com.ulanzi.ulanzistudio.opencode","key":"","actionid":"","keylist":"A"}
+      ]
+    },
+    {
+      "placement": {"uuid":"com.ulanzi.ulanzistudio.opencode.newSession","key":"4","actionid":"4"},
+      "run": {"cmd":"run","uuid":"com.ulanzi.ulanzistudio.opencode.newSession","key":"4","actionid":"4","code":0,"param":null},
+      "hotkeys": [
+        {"cmd":"hotkey","uuid":"com.ulanzi.ulanzistudio.opencode","key":"","actionid":"","keylist":"Ctrl+X"},
+        {"cmd":"hotkey","uuid":"com.ulanzi.ulanzistudio.opencode","key":"","actionid":"","keylist":"N"}
+      ]
+    },
+    {
+      "placement": {"uuid":"com.ulanzi.ulanzistudio.opencode.previousTab","key":"5","actionid":"5"},
+      "run": {"cmd":"run","uuid":"com.ulanzi.ulanzistudio.opencode.previousTab","key":"5","actionid":"5","code":0,"param":null},
+      "hotkeys": [
+        {"cmd":"hotkey","uuid":"com.ulanzi.ulanzistudio.opencode","key":"","actionid":"","keylist":"Alt+Up"}
+      ]
+    },
+    {
+      "placement": {"uuid":"com.ulanzi.ulanzistudio.opencode.nextTab","key":"6","actionid":"6"},
+      "run": {"cmd":"run","uuid":"com.ulanzi.ulanzistudio.opencode.nextTab","key":"6","actionid":"6","code":0,"param":null},
+      "hotkeys": [
+        {"cmd":"hotkey","uuid":"com.ulanzi.ulanzistudio.opencode","key":"","actionid":"","keylist":"Alt+Down"}
+      ]
+    },
+    {
+      "placement": {"uuid":"com.ulanzi.ulanzistudio.opencode.latestMessage","key":"7","actionid":"7"},
+      "run": {"cmd":"run","uuid":"com.ulanzi.ulanzistudio.opencode.latestMessage","key":"7","actionid":"7","code":0,"param":null},
+      "hotkeys": [
+        {"cmd":"hotkey","uuid":"com.ulanzi.ulanzistudio.opencode","key":"","actionid":"","keylist":"End"}
+      ]
+    },
+    {
+      "placement": {"uuid":"com.ulanzi.ulanzistudio.opencode.recentModel","key":"8","actionid":"8"},
+      "run": {"cmd":"run","uuid":"com.ulanzi.ulanzistudio.opencode.recentModel","key":"8","actionid":"8","code":0,"param":null},
+      "hotkeys": [
+        {"cmd":"hotkey","uuid":"com.ulanzi.ulanzistudio.opencode","key":"","actionid":"","keylist":"F2"}
+      ]
+    }
+  ]
+}

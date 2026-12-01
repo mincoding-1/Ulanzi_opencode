@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "profile_id": "coding-opencode",
+  "work_item": "05-agent-navigation",
+  "profile_path": "/home/ubuntu/dev/Ulanzi_Plugins/opencode/docs/AI_coding_profiles/Coding_OpenCode_Profile.md",
+  "goal": {"summary":"기존 35 + 새 6개(41개 누적), 일반 탭 키 Alt 복원","source_references":["01_conception_attempt-002.md","product:/docs/project/roadmap.md"]},
+  "current":{"phase":"06","work_unit":"WU-001","responsibility":"Linux 통합 수용; 비공개 다운로드 경로 안내 및 사용자 실기기 관찰 대기","actor":"lead-engineer"},
+  "references":{"conception":"01_conception_attempt-002.md, 상속 01_conception.md","conception_approval":"01_conception_attempt-002.md — 2026-12-02 사용자 승인(좌우 하위 탭만 보류)","plan":"02_plan_attempt-003.md — 승인 Plan 3 및 Plan 2/1 상속","plan_approval":"2026-12-02 사용자 ‘승인할게 진행해’, 검토된 Plan 3 승인 질문에 대응; SHA-256 7361a637ab5cf14ae0c18fc2265053fe3debac08c0ba2ba3cd10fae9f18157dd. 기존 Plan 2/비공개 범위 승인 유지.","plan_review":"02_plan_review_attempt-003.md — READY_FOR_USER_DECISION 및 기존 Plan 2 리뷰","route_decision":"01_conception.md#사용자-범위와-경로 — 정식 Work","beta_selection":"RUN — 동일 후보 비공개 전달, 사용자 직접 Windows 설치·시험·복구; Ctrl+P용 VS Code 설정은 사용자만","integration_report":"05_integration_report.md — 동일 0.5.0 ZIP의 Linux 통합 수용","beta_report":null,"feedback_basis":["../04-session-shortcuts/06_user_trial.md — 0.4.0 사용자 보고","02_user_key_trial.md — v2.4.3 Which-Key 사전 키보드 토글"],"handoff":["06_delivery.md — 비공개 베타 다운로드 및 복구 안내; 07 미완료"]},
+  "work_units":[{"id":"WU-001","outcome":"0.5.0의 41개 누적 ZIP, 일반 탭 Alt 복원 및 설치·복구","progress":"04 WU_TECHNICAL_PASS; V3 최종 ZIP Linux 통합 수용","references":["04_impl_audit_WU-001.md","04_candidate_WU-001.sha256","05_integration_report.md"]}],
+  "remaining_obligations":[{"owner":"user","remaining_work":"동일 ZIP 직접 다운로드/설치 및 Windows 실기기 효과·버전·출처 보고","source_reference":"06_delivery.md"},{"owner":"lead-engineer","remaining_work":"06 정확한 최종 대상 관찰 요청·판단 및 07 인계","source_reference":"02_plan_attempt-003.md"},{"owner":"lead-engineer","remaining_work":"최종 ZIP/복구 ZIP과 공유 SDK/소스 및 검사 근거를 참조·복구에 필요한 동안 보존","source_reference":"05_integration_report.md"}],
+  "open_issues":[{"owner":"lead-engineer","summary":"v2.4.3 사전 Which-Key 토글 사용자 보고를 확보함. 실기기 최종 토글/무실행, Ctrl+P 전달과 기존 배치 보존은 미확인."}],
+  "delegations":[],
+  "decision_history":[{"actor":"user","outcome":"8개 추가, 일반 탭 Alt 복원, Ctrl+P 설정 사용자 직접, 정식 Work 선택","source_reference":"01_conception.md","date":"2026-12-02"}],
+  "next_action":{"action":"포괄 사용자 성공 보고에 이미 시험한 대상·효과의 필요한 세부 사실을 연결한 뒤 06 관찰 요청과 판단","reason":"06_user_trial.md에 일반 성공을 기록했다. 지정 ZIP·배치 및 개별 효과를 추론하지 않는다."},
+  "checkpoint":"05_integration_report.md 수용, 06_delivery.md에 동일 ZIP 경로 및 복구 조건 기록. 중복 ZIP/추출물과 빈 Validator 실행 경로 정리. 원본·로그 유지. 다운로드·Windows 설치/시험 미확인. 설정 변경/커밋/푸시 없음.",
+  "last_updated":"2026-12-02T06:19:42+09:00"
+}

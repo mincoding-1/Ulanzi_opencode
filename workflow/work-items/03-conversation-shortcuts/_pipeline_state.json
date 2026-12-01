@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "profile_id": "coding-opencode",
+  "work_item": "03-conversation-shortcuts",
+  "profile_path": "/home/ubuntu/dev/Ulanzi_Plugins/opencode/docs/AI_coding_profiles/Coding_OpenCode_Profile.md",
+  "goal": {"summary": "기존 8개와 대화·전환·복사 버튼 10개를 한 D200H 패키지로 제공 및 실기기 검증", "source_references": ["01_conception.md", "product:/docs/project/roadmap.md"]},
+  "current": {"phase": "06", "work_unit": "WU-001", "responsibility": "동일 0.3.0 ZIP의 비공개 인계; Windows 결과 대기", "actor": "lead-engineer"},
+  "references": {"conception": "01_conception.md", "conception_approval": "01_conception.md#승인 — 사용자 2026-11-30", "plan": "02_plan_attempt-002.md — Plan 2, 02_plan.md 상속", "plan_approval": "사용자 2026-11-30, 수정 계획/비공개 실기기 승인 질문에 ‘승인할게 진행해’; sha256:7e5f832143e92ec968e487ca632b66bc0870252ac1028c3f4d481e4ebc9c4294", "plan_review": "02_plan_review_attempt-002.md — Plan 2 READY_FOR_USER_DECISION; 대상 해시 일치", "route_decision": "01_conception.md#의도와-경로 — 정식 Work", "beta_selection": "RUN — 비공개 ZIP 전달, 사용자 직접 Windows 시험 및 필요시 복구", "integration_report": null, "beta_report": null, "feedback_basis": ["../02-navigation-shortcuts/06_user_trial.md — 0.2.0 실기기 및 한글 입력 제한"], "handoff": []},
+  "work_units": [{"id":"WU-001","outcome":"0.3.0의 18개 단축키 통합본과 업그레이드 안내","progress":"후보 1 WU_TECHNICAL_PASS. 05와 Windows는 별도.","references":["03_step_WU-001.md","03_validation_contract.md","03_step_audit_WU-001.md","04_impl_WU-001.md","04_candidate_WU-001.sha256","04_impl_audit_WU-001.md"]}],
+  "remaining_obligations": [{"owner":"user","remaining_work":"지정 ZIP 출처와 D200H 실기기 검증 결과","source_reference":"06_delivery.md"},{"owner":"lead-engineer","remaining_work":"06 관찰 요청·판단 및 07 인계","source_reference":"02_plan_attempt-002.md"}],
+  "open_issues": [{"owner": "lead-engineer", "summary": "0.2.0 선행 베타 판단 대기; 새 버튼의 VS Code 전달 및 Windows 클립보드 귀착은 아직 미검증"}],
+  "delegations": [],
+  "decision_history": [{"actor": "user", "outcome": "10개 버튼 묶음 추진 및 정식 Work 경로 선택", "source_reference": "01_conception.md#의도와-경로", "date": "2026-11-30"},{"actor":"user","outcome":"18개 통합본 Conception 1 승인","source_reference":"01_conception.md#승인","date":"2026-11-30"}],
+  "next_action": {"action": "사용자가 이미 관찰한 필수 Windows 결과의 예외와 구별 조건을 확인한다.", "reason": "06_user_trial.md에 전체 동작·지정 ZIP·기존 배치 유지 사용자 보고를 보존했다. 개별 구별 조건은 후보의 키 프레임으로 대체할 수 없다."},
+  "checkpoint": "05 독립 근거와 두 ZIP을 보존. 0.3.0 사용자 실기기 보고 수신. 해시 요청 없음. 06 판단/07 인계 대기.",
+  "last_updated": "2026-11-30T18:45:31+09:00"
+}

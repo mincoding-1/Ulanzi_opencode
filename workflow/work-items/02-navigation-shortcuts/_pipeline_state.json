@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "profile_id": "coding-opencode",
+  "work_item": "02-navigation-shortcuts",
+  "profile_path": "/home/ubuntu/dev/Ulanzi_Plugins/opencode/docs/AI_coding_profiles/Coding_OpenCode_Profile.md",
+  "goal": {"summary": "D200H의 OpenCode 버튼 다섯 개 추가 및 기존 세 개 유지", "source_references": ["01_conception.md", "product:/docs/project/roadmap.md"]},
+  "current": {"phase": "06", "work_unit": "WU-001", "responsibility": "Windows 사용자 보고 수신; 동일 대상의 06 Validator 관찰", "actor": "lead-engineer"},
+  "references": {"conception": "01_conception.md", "conception_approval": "01_conception.md#승인 — 사용자 2026-11-29", "plan": "02_plan_attempt-003.md — Windows 사용자 해시만 교체; 02_plan_attempt-002.md 및 02_plan.md의 나머지 적용", "plan_approval": "2026-11-29 Plan 2 + 비공개 베타 승인(sha256:cbecd2057ee0f115adc09e61fab5c2008bb6425c81ddf7afefe5b5297aa059d1); 2026-11-30 사용자가 검토 완료된 Plan 3의 출처 확인 방식으로 ‘같은 ZIP, 배치 유지’를 선택(06_user_trial.md)", "plan_review": "02_plan_review_attempt-002.md 및 02_plan_review_attempt-003.md — READY_FOR_USER_DECISION", "route_decision": "01_conception.md#의도와-경로 — 사용자 정식 Work 선택", "beta_selection": "RUN — 사용자 승인 Plan 2 범위의 비공개 파일 제공 및 사용자 직접 교체·검증·복구", "integration_report": "05_integration_report.md — Linux 통합 수용, 동일 후보 Windows 베타 진행", "beta_report": null, "feedback_basis": ["../01-basic-shortcuts/06_user_trial.md — 0.1.0", "06_user_trial.md — 한글 입력 제한"], "handoff": []},
+  "work_units": [{"id": "WU-001", "outcome": "탐색 5개 추가, 기존 3개와 업그레이드 호환 및 복구", "progress": "Step 2 PASS; 후보 2 WU_TECHNICAL_PASS, 05/06 별도", "references": ["03_step_audit_WU-001_attempt-002.md", "04_impl_audit_WU-001.md", "04_impl_WU-001_attempt-002.md", "04_candidate_WU-001_attempt-002.sha256", "04_impl_audit_WU-001_attempt-002.md"]}],
+  "remaining_obligations": [{"owner": "user", "remaining_work": "이미 한 탭 시험에서 세 OpenCode 탭의 가운데를 각각 시작점으로 썼는지와 VS Code 에디터 탭 불변 여부가 기억나면 확인", "source_reference": "02_plan_attempt-002.md"}, {"owner": "lead-engineer", "remaining_work": "06 판단과 07 인계", "source_reference": "06_validator_observation_win-02.md"}],
+  "open_issues": [{"owner": "lead-engineer", "summary": "06_user_trial.md에 한글 자판에서 문자 단축키 제약 기록. 사용자는 새 키 설정을 보류했고 기본 단축키 유지. 전체 동작 보고의 상세 방향 판별 근거는 06 판단에서 검토한다."}],
+  "delegations": [],
+  "decision_history": [{"actor": "user", "outcome": "다섯 버튼 우선과 정식 Work 선택. 닫기 단독 경로 미확인 시 보류.", "source_reference": "01_conception.md#의도와-경로", "date": "2026-11-29"}, {"actor": "user", "outcome": "Conception 1 및 제시한 성공·업그레이드 조건 승인", "source_reference": "01_conception.md#승인", "date": "2026-11-29"}, {"actor": "inspector", "outcome": "Plan 1 REVISION_REQUIRED: 최초 실기기 시점·중단 조건 및 탭 방향 구별", "source_reference": "02_plan_review.md", "date": "2026-11-29"}, {"actor": "inspector", "outcome": "Plan 2 READY_FOR_USER_DECISION", "source_reference": "02_plan_review_attempt-002.md", "date": "2026-11-29"}, {"actor": "user", "outcome": "Plan 2 및 비공개 베타 승인", "source_reference": "사용자 대화, 검토된 구현 계획 및 실기기 테스트 범위 승인 질문 직후", "date": "2026-11-29"}],
+  "next_action": {"action": "사용자 기존 시험의 시작 상태·VS Code 에디터 탭 결과를 확인한다.", "reason": "win-02에서 반대 방향 사용자 보고를 대조했다. 에디터 탭 불변과 세 탭의 같은 출발점은 별도로 확인되지 않았다."},
+  "checkpoint": "win-01/02 및 원래 사용자 응답 보존. 두 Validator 작업 종료, 실행 자료 없음. 서버 ZIP 유지. 재시험하지 않았다.",
+  "last_updated": "2026-11-30T11:16:48+09:00"
+}

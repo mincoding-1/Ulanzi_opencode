@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "profile_id": "coding-opencode",
+  "work_item": "04-session-shortcuts",
+  "profile_path": "/home/ubuntu/dev/Ulanzi_Plugins/opencode/docs/AI_coding_profiles/Coding_OpenCode_Profile.md",
+  "goal": {"summary": "대화 검색 보류, 기존 18개 + 새 17개의 D200H용 35개 누적 ZIP 제공", "source_references": ["01_conception_attempt-002.md", "product:/docs/project/roadmap.md"]},
+  "current": {"phase": "06", "work_unit": "WU-001", "responsibility": "동일 ZIP 비공개 인계, 사용자 Windows 실기기 결과 대기", "actor": "lead-engineer"},
+  "references": {"conception":"01_conception_attempt-002.md — Conception 2 및 최초본 상속","conception_approval":"01_conception_attempt-002.md — 사용자 2026-11-30의 검색 보류 승인","plan":"02_plan_attempt-003.md — Plan 3 및 대체되지 않은 Plan 2/1","plan_approval":"2026-11-30 사용자 ‘승인할게 진행해’, 검토된 Plan 3와 비공개 Windows 테스트 요청 직후; SHA-256 ea32f86e8c7ab71aaf2947f05414466f0bdf5dc7e870d4f7c1a3960eb9d9a330","plan_review":"02_plan_review_attempt-003.md — READY_FOR_USER_DECISION","route_decision":"01_conception.md#의도와-경로 — 사용자 정식 Work 선택","beta_selection":"RUN — 동일 0.4.0 ZIP 비공개 전달, 사용자 직접 Windows 시험·복구, 해시 제출·설정 변경 없음","integration_report":"05_integration_report.md — Linux 수용, 동일 ZIP 비공개 Windows 베타 진행","beta_report":null,"feedback_basis":["../03-conversation-shortcuts/06_user_trial.md — 0.3.0 실기기 보고"],"handoff":[]},
+  "work_units": [{"id":"WU-001","outcome":"0.4.0 기존 18개 및 새 17개의 35개 단일 누적 ZIP, 설치·복구","progress":"후보 1 WU_TECHNICAL_PASS; 05 및 실제 Windows 별도","references":["03_step_WU-001_attempt-003.md","03_validation_contract_WU-001_attempt-003.md","03_step_audit_WU-001_attempt-003.md","04_impl_WU-001.md","04_candidate_WU-001.sha256","04_impl_audit_WU-001.md"]}],
+  "remaining_obligations": [{"owner":"user","remaining_work":"지정 ZIP 출처, 기존 배치와 35개 Windows 실기기 결과","source_reference":"06_delivery.md"},{"owner":"lead-engineer","remaining_work":"06 최종 관찰 및 판단과 07 인계","source_reference":"02_plan_attempt-003.md"}],
+  "open_issues": [{"owner":"lead-engineer","summary":"0.3.0 실기기 판단 별도. 숫자·다시 열기 키의 VS Code 선점 및 OpenCode 탭 번호 구별은 미검증."}],
+  "delegations": [],
+  "decision_history": [{"actor":"user","outcome":"앞선 11개에 탭 4~10 추가; Diff 및 긴 프롬프트 보류; 정식 Work 선택","source_reference":"01_conception.md#의도와-경로","date":"2026-11-30"},{"actor":"user","outcome":"Conception 1과 기존 배치·탭 삭제 금지·복구 조건 승인","source_reference":"01_conception.md#승인","date":"2026-11-30"}],
+  "next_action": {"action":"정확한 0.4.0 다운로드를 안내하고 실측 사용자 응답을 받는다.","reason":"Linux 05를 수용했다. 실기기 효과의 확인은 사용자만 할 수 있다."},
+  "checkpoint": "05 관찰과 기존 키 일치 비교 보존, Validator 종료/fixture 제거 확인. ZIP·0.3.0 복구·source-01/·SDK 및 필요 로그 보존. Windows 수령 미확인.",
+  "last_updated": "2026-11-30T20:47:29+09:00"
+}

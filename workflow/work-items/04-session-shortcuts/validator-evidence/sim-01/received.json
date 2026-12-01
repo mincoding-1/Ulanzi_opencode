@@ -1,0 +1,918 @@
+{
+  "sha256": "0d7b7e05a7b77de1a788201222ecc93fe3c6a8f4fdbbc8cda5fbbe12e288b19b",
+  "sdk": "550ab80c69285ecf259bd494a7fff767c14f0c0f",
+  "port": 44089,
+  "mode": "simulator sockets, no Windows keystrokes",
+  "rows": [
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.sessions",
+        "key": "1",
+        "actionid": "1"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.sessions",
+        "key": "1",
+        "actionid": "1",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Ctrl+X"
+        },
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "L"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.models",
+        "key": "2",
+        "actionid": "2"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.models",
+        "key": "2",
+        "actionid": "2",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Ctrl+X"
+        },
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "M"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.agents",
+        "key": "3",
+        "actionid": "3"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.agents",
+        "key": "3",
+        "actionid": "3",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Ctrl+X"
+        },
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "A"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.newSession",
+        "key": "4",
+        "actionid": "4"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.newSession",
+        "key": "4",
+        "actionid": "4",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Ctrl+X"
+        },
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "N"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.previousTab",
+        "key": "5",
+        "actionid": "5"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.previousTab",
+        "key": "5",
+        "actionid": "5",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Ctrl+Shift+Tab"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.nextTab",
+        "key": "6",
+        "actionid": "6"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.nextTab",
+        "key": "6",
+        "actionid": "6",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Ctrl+Tab"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.latestMessage",
+        "key": "7",
+        "actionid": "7"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.latestMessage",
+        "key": "7",
+        "actionid": "7",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "End"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.recentModel",
+        "key": "8",
+        "actionid": "8"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.recentModel",
+        "key": "8",
+        "actionid": "8",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "F2"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.pageUp",
+        "key": "9",
+        "actionid": "9"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.pageUp",
+        "key": "9",
+        "actionid": "9",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "PageUp"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.pageDown",
+        "key": "10",
+        "actionid": "10"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.pageDown",
+        "key": "10",
+        "actionid": "10",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "PageDown"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.firstMessage",
+        "key": "11",
+        "actionid": "11"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.firstMessage",
+        "key": "11",
+        "actionid": "11",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Home"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.lastUserMessage",
+        "key": "12",
+        "actionid": "12"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.lastUserMessage",
+        "key": "12",
+        "actionid": "12",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Alt+End"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.previousUnreadTab",
+        "key": "13",
+        "actionid": "13"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.previousUnreadTab",
+        "key": "13",
+        "actionid": "13",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Alt+Shift+Up"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.nextUnreadTab",
+        "key": "14",
+        "actionid": "14"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.nextUnreadTab",
+        "key": "14",
+        "actionid": "14",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Alt+Shift+Down"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.nextAgent",
+        "key": "15",
+        "actionid": "15"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.nextAgent",
+        "key": "15",
+        "actionid": "15",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Shift+Tab"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.recentModelReverse",
+        "key": "16",
+        "actionid": "16"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.recentModelReverse",
+        "key": "16",
+        "actionid": "16",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Shift+F2"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.timeline",
+        "key": "17",
+        "actionid": "17"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.timeline",
+        "key": "17",
+        "actionid": "17",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Ctrl+X"
+        },
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "G"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.copyMessage",
+        "key": "18",
+        "actionid": "18"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.copyMessage",
+        "key": "18",
+        "actionid": "18",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Ctrl+X"
+        },
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Y"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.tab1",
+        "key": "19",
+        "actionid": "19"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.tab1",
+        "key": "19",
+        "actionid": "19",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Ctrl+1"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.tab2",
+        "key": "20",
+        "actionid": "20"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.tab2",
+        "key": "20",
+        "actionid": "20",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Ctrl+2"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.tab3",
+        "key": "21",
+        "actionid": "21"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.tab3",
+        "key": "21",
+        "actionid": "21",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Ctrl+3"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.tab4",
+        "key": "22",
+        "actionid": "22"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.tab4",
+        "key": "22",
+        "actionid": "22",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Ctrl+4"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.tab5",
+        "key": "23",
+        "actionid": "23"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.tab5",
+        "key": "23",
+        "actionid": "23",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Ctrl+5"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.tab6",
+        "key": "24",
+        "actionid": "24"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.tab6",
+        "key": "24",
+        "actionid": "24",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Ctrl+6"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.tab7",
+        "key": "25",
+        "actionid": "25"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.tab7",
+        "key": "25",
+        "actionid": "25",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Ctrl+7"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.tab8",
+        "key": "26",
+        "actionid": "26"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.tab8",
+        "key": "26",
+        "actionid": "26",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Ctrl+8"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.tab9",
+        "key": "27",
+        "actionid": "27"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.tab9",
+        "key": "27",
+        "actionid": "27",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Ctrl+9"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.tab10",
+        "key": "28",
+        "actionid": "28"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.tab10",
+        "key": "28",
+        "actionid": "28",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Ctrl+0"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.reopenTab",
+        "key": "29",
+        "actionid": "29"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.reopenTab",
+        "key": "29",
+        "actionid": "29",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Ctrl+Shift+T"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.openRecent",
+        "key": "30",
+        "actionid": "30"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.openRecent",
+        "key": "30",
+        "actionid": "30",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Ctrl+O"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.cycleVariant",
+        "key": "31",
+        "actionid": "31"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.cycleVariant",
+        "key": "31",
+        "actionid": "31",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Ctrl+T"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.showStatus",
+        "key": "32",
+        "actionid": "32"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.showStatus",
+        "key": "32",
+        "actionid": "32",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Ctrl+X"
+        },
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "S"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.toggleSidebar",
+        "key": "33",
+        "actionid": "33"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.toggleSidebar",
+        "key": "33",
+        "actionid": "33",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Ctrl+X"
+        },
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "B"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.toggleTerminal",
+        "key": "34",
+        "actionid": "34"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.toggleTerminal",
+        "key": "34",
+        "actionid": "34",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Ctrl+X"
+        },
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "T"
+        }
+      ]
+    },
+    {
+      "placement": {
+        "uuid": "com.ulanzi.ulanzistudio.opencode.closeTab",
+        "key": "35",
+        "actionid": "35"
+      },
+      "run": {
+        "cmd": "run",
+        "uuid": "com.ulanzi.ulanzistudio.opencode.closeTab",
+        "key": "35",
+        "actionid": "35",
+        "code": 0,
+        "param": null
+      },
+      "hotkeys": [
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "Ctrl+X"
+        },
+        {
+          "cmd": "hotkey",
+          "uuid": "com.ulanzi.ulanzistudio.opencode",
+          "key": "",
+          "actionid": "",
+          "keylist": "W"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "profile_id": "coding-opencode",
+  "work_item": "01-basic-shortcuts",
+  "profile_path": "/home/ubuntu/dev/Ulanzi_Plugins/opencode/docs/AI_coding_profiles/Coding_OpenCode_Profile.md",
+  "goal": {
+    "summary": "Windows D200H에서 OpenCode 세션·모델·에이전트 목록을 여는 기본 버튼을 설치하고 검증한다.",
+    "source_references": ["01_conception.md", "product:/docs/project/roadmap.md"]
+  },
+  "current": {"phase": "07", "work_unit": null, "responsibility": "실기기 베타 수용·사용 인계·Work 종료", "actor": "lead-engineer"},
+  "references": {
+    "conception": "01_conception.md (Conception 1)",
+    "conception_approval": "01_conception.md#승인 — 사용자 2026-11-29",
+    "plan": "02_plan.md (Plan 1 후보)",
+    "plan_approval": "사용자 2026-11-29: Plan 1 및 비공개 실기기 범위 제시 직후 ‘승인할게 진행해’",
+    "plan_review": "02_plan_review.md — READY_FOR_USER_DECISION, Plan 1/Conception 1 해시 일치 확인",
+    "route_decision": "01_conception.md#의도와-진행-경로 — 사용자 선택: 정식 Work",
+    "beta_selection": "RUN — 02_plan.md#관찰과-완료, 비공개 파일 전달 및 사용자 직접 실기기 검증",
+    "integration_report": "05_integration_report.md — 최종 ZIP Linux 통합 수용 및 베타 진행",
+    "beta_report": "06_beta_report.md",
+    "feedback_basis": ["06_user_trial.md — 0.1.0 뒤로/ESC 실사용 의견"],
+    "handoff": ["07_manual.md", "product:/docs/usage.md"]
+  },
+  "work_units": [
+    {"id": "WU-001", "outcome": "설치 가능한 단축키 액션 세 개와 사용 안내", "progress": "후보 1 기술 PASS, 최종 Linux 통합 및 Windows 사용자 실기기 베타 완료", "references": ["03_step_WU-001_attempt-002.md", "03_validation_contract_WU-001_attempt-002.md", "03_step_audit_WU-001_attempt-002.md", "04_impl_WU-001.md", "04_candidate_WU-001.sha256", "04_impl_audit_WU-001.md"]}
+  ],
+  "remaining_obligations": [],
+  "open_issues": [],
+  "delegations": [],
+  "decision_history": [
+    {"actor": "user", "outcome": "명령 메뉴 제외, 세션·모델·에이전트 버튼 범위 승인, 정식 Work 선택", "source_reference": "01_conception.md#의도와-진행-경로", "date": "2026-11-29"},
+    {"actor": "user", "outcome": "기획안 1판과 제시한 완료 조건 승인", "source_reference": "01_conception.md#승인", "date": "2026-11-29"},
+    {"actor": "inspector", "outcome": "READY_FOR_USER_DECISION", "source_reference": "02_plan_review.md", "date": "2026-11-29"},
+    {"actor": "user", "outcome": "리뷰된 Plan 1 및 비공개 실기기 테스트 승인", "source_reference": "사용자 대화 2026-11-29 ‘승인할게 진행해’; Plan sha256:e2875e5b1e7bdc4f023c8a6ce99eddfe878605fb3beac03fd8889c61be34e4bd", "date": "2026-11-29"},
+    {"actor": "inspector", "outcome": "STEP_DESIGN_NON_ACCEPTANCE; P1-01 취소 검증, P1-02 실제 배치 검증", "source_reference": "03_step_audit_WU-001.md", "date": "2026-11-29"},
+    {"actor": "inspector", "outcome": "STEP_DESIGN_PASS; P1-01/02 해소", "source_reference": "03_step_audit_WU-001_attempt-002.md", "date": "2026-11-29"},
+    {"actor": "inspector", "outcome": "WU_TECHNICAL_PASS; 후보 1", "source_reference": "04_impl_audit_WU-001.md", "date": "2026-11-29"},
+    {"actor": "lead-engineer", "outcome": "05 Linux 통합 수용, 비공개 Windows 베타로 진행", "source_reference": "05_integration_report.md", "date": "2026-11-29"},
+    {"actor": "lead-engineer", "outcome": "06 동일 ZIP Windows 비공개 베타 수용 및 07 종료", "source_reference": "06_beta_report.md + 07_manual.md", "date": "2026-11-29"}
+  ],
+  "next_action": {"action": null, "reason": "Work 종료. 뒤로/닫기는 사용자 선택 시 0.1.0에 연결된 새 Work."},
+  "checkpoint": "06 결과/제한과 07 인계를 보존했다. ZIP·공유 환경의 지속 보관은 07 참조. 커밋·푸시 없음.",
+  "last_updated": "2026-11-29T19:54:20+09:00"
+}

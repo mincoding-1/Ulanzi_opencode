@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "profile_id": "coding-opencode",
+  "profile_path": "/home/ubuntu/dev/Ulanzi_Plugins/opencode/docs/AI_coding_profiles/Coding_OpenCode_Profile.md",
+  "work_item": "06-pane-prompt-navigation",
+  "goal": {"summary":"기존 41개와 신규 9개(사용자 프롬프트 두 방향 포함)의 50개 누적 ZIP","source_references":["01_conception_attempt-002.md","product:/docs/project/roadmap.md"]},
+  "current":{"phase":"06","work_unit":"WU-001","responsibility":"Linux 통합 수용; 비공개 ZIP 안내 및 사용자 실기기 결과 대기","actor":"lead-engineer"},
+  "references":{"conception":"01_conception_attempt-002.md, 상속 01_conception.md","conception_approval":"01_conception_attempt-002.md — 탭 설정 유지 및 두 버튼만 제외에 대해 2026-12-02 ‘승인할게 진행해’; 앞선 정식 승인 상속","plan":"02_plan_attempt-002.md — 승인 Plan 2, 지정 조건만 Plan 1 상속","plan_approval":"2026-12-02 사용자 ‘승인할게 진행해’ — 검토된 50개 Plan 2 및 비공개 베타 승인 질문에 대응; Plan SHA-256 94dc0d46ed6cc8da3b6a9e58fa96df2f4eed5cce9159eae6028d0c3af73daacf","plan_review":"02_plan_review_attempt-002.md — READY_FOR_USER_DECISION, 후보 해시 일치; 기존 Plan 1 REVISION_REQUIRED 보존","route_decision":"01_conception.md — 사용자 정식 Work 선택 유지","beta_selection":"RUN — 동일 ZIP 비공개 다운로드, Windows/D200H 설치·시험·복구 사용자만 수행; 추가 설정 변경 없음","integration_report":"05_integration_report.md — 동일 ZIP Linux 통합 수용","beta_report":null,"feedback_basis":["../05-agent-navigation/06_user_trial.md"],"handoff":["06_delivery.md — 비공개 베타 안내; 07 미완료"]},
+  "work_units":[{"id":"WU-001","outcome":"0.6.0 단일 50개 ZIP과 0.5.0 복구","progress":"04 WU_TECHNICAL_PASS 및 동일 후보 V3 통합 수용","references":["04_impl_audit_WU-001.md","05_integration_report.md"]}],
+  "remaining_obligations":[{"owner":"user","remaining_work":"지정 동일 ZIP 다운로드/설치 및 기존 배치·신규 9개 실기기 효과 보고","source_reference":"06_delivery.md"},{"owner":"lead-engineer","remaining_work":"06 최종 관찰 요청 및 판단, 07 인계; 증거/ZIP/SDK/고정 소스 보존","source_reference":"02_plan_attempt-002.md"}],
+  "open_issues":[{"owner":"lead-engineer","summary":"Ctrl+F/Ctrl+I는 승인 보류. 커스텀 두 키 실제 전달은 미관찰. 0.5.0 세부 판단 별도."}],
+  "delegations":[],
+  "decision_history":[{"actor":"user","outcome":"신규 9개 및 프롬프트 이동 두 버튼을 전부 포함하는 방향 선택","source_reference":"01_conception.md","date":"2026-12-02"},{"actor":"user","outcome":"“좋아 여기까지 커밋푸시 진행해줘” — 제품의 현재 개발 이력에 한 번 적용, Windows 베타 판단은 별도","source_reference":"0.6.0 비공개 베타 안내 직후 사용자 요청","date":"2026-12-02"}],
+  "next_action":{"action":"비공개 경로 안내 후 동일 ZIP Windows 실기기 관찰을 받는다.","reason":"05 수용은 실제 키 전달과 화면 효과를 입증하지 않는다."},
+  "checkpoint":"05 독립 관찰 및 통합 판단 보존. 중복 빌드/추출 및 빈 Validator 부모 정리. 두 ZIP·로그 보존. 사용자 다운로드/실기기 미확인. 소스 이력의 현재 상태를 사용자 요청으로 초기 커밋 및 원격 백업 대상으로 삼는다; 제품 릴리스/배포는 아님.",
+  "last_updated":"2026-12-02T06:55:41+09:00"
+}
