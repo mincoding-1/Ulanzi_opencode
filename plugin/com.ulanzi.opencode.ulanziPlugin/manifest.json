@@ -2,7 +2,7 @@
   "Name": "Ulanzi_opencode",
   "Description": "OpenCode terminal shortcuts; focus the OpenCode terminal before use.",
   "Author": "mincoding-1",
-  "Version": "0.6.0",
+  "Version": "0.6.1",
   "UUID": "com.ulanzi.ulanzistudio.opencode",
   "Type": "JavaScript",
   "CodePath": "app.js",

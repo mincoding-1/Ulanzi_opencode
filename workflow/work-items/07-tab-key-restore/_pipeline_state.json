@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "profile_id": "coding-opencode",
+  "work_item": "07-tab-key-restore",
+  "profile_path": "/home/ubuntu/dev/Ulanzi_Plugins/opencode/docs/AI_coding_profiles/Coding_OpenCode_Profile.md",
+  "goal": {
+    "summary": "일반 탭 두 키만 Ctrl 조합으로 복원한 50개 누적 후보",
+    "source_references": [
+      "01_conception.md"
+    ]
+  },
+  "current": {
+    "phase": "06",
+    "work_unit": "WU-001",
+    "responsibility": "Linux 통합 수용; 비공개 ZIP 안내 및 Windows 실기기 결과 대기",
+    "actor": "lead-engineer"
+  },
+  "references": {
+    "conception": "01_conception.md",
+    "conception_approval": "2026-12-02 ‘승인할게 진행해’ — 새 50개 ZIP 및 동일 정식 검증 경로 제안에 응답. SHA-256 d3e7728059f7aacf59d49ab5b879c488e72a814d2ffd123ac2031c20695f707a",
+    "plan": "02_plan_attempt-002.md — 승인, 02_plan.md 상속",
+    "plan_approval": "2026-12-02 ‘승인할게 진행해’ — 검토된 Plan 2 및 비공개 Windows D200H 테스트 질문에 응답; SHA-256 395772c35e11bbe0062be4eb2f6f443dfffd7947dfeb0e7f8e2e171ff6bf9e61",
+    "plan_review": "02_plan_review_attempt-002.md — READY_FOR_USER_DECISION; Plan 1 판정 보존",
+    "route_decision": "01_conception.md — 사용자 정식 경로 승인",
+    "beta_selection": "RUN — 0.6.1 동일 ZIP 비공개 안내; 사용자 직접 설치·시험·복구, 설정 변경 없음",
+    "integration_report": "05_integration_report.md — 동일 0.6.1 ZIP Linux 통합 수용",
+    "beta_report": null,
+    "feedback_basis": [
+      "../06-pane-prompt-navigation/06_delivery.md"
+    ],
+    "handoff": [
+      "06_delivery.md — 비공개 베타 안내; 07 미완료"
+    ]
+  },
+  "work_units": [
+    {
+      "id": "WU-001",
+      "outcome": "0.6.1 50개 누적 ZIP, 일반 탭 두 키만 복원, 0.6.0 복구",
+      "progress": "04 및 동일 최종 ZIP Linux V3 수용; 실기기 효과 미확인",
+      "references": [
+        "04_impl_audit_WU-001_attempt-002.md",
+        "05_integration_report.md"
+      ]
+    }
+  ],
+  "remaining_obligations": [
+    {
+      "owner": "user",
+      "remaining_work": "동일 ZIP 설치/첫 두 방향 사용자 실기기 결과, 성공 시 기존 배치와 핵심 키 표본",
+      "source_reference": "06_delivery.md"
+    },
+    {
+      "owner": "lead-engineer",
+      "remaining_work": "06 최종 관찰 요청·판단 및 07 인계; 두 ZIP·근거·공유 SDK 보존",
+      "source_reference": "02_plan_attempt-002.md"
+    }
+  ],
+  "open_issues": [
+    {
+      "owner": "lead-engineer",
+      "summary": "0.6.0 Windows 검증은 별도 미완료; 새 Ctrl 키의 VS Code 소비는 신규 후보에서 확인."
+    }
+  ],
+  "delegations": [],
+  "decision_history": [
+    {
+      "actor": "user",
+      "outcome": "이전 일반 탭 Ctrl+Shift+Tab, 다음 일반 탭 Ctrl+Tab으로 복원 요청",
+      "source_reference": "01_conception.md",
+      "date": "2026-12-02"
+    },
+    {
+      "actor": "user",
+      "outcome": "“좋아 커밋푸시 진행해” — 0.6.1 개발 이력을 제품 origin/master에 한 번 게시 요청. Windows 베타 수용이나 릴리스와는 별개.",
+      "source_reference": "06_delivery.md 안내 직후 사용자 요청",
+      "date": "2026-12-02"
+    }
+  ],
+  "next_action": {
+    "action": "비공개 ZIP 경로 안내 후 첫 실기기 결과를 받는다.",
+    "reason": "Linux 통합 통과와 Windows 키 소비는 별개다."
+  },
+  "checkpoint": "05 관찰/판단 보존. 중복 빌드/추출과 빈 Validator 부모 정리. 두 ZIP·로그 보존. 다운로드·Windows 실기기 미확인. 사용자 요청대로 현재 개발 이력을 커밋 및 푸시 대상으로 삼으며 ZIP은 게시하지 않는다.",
+  "last_updated": "2026-12-02T07:32:19+09:00"
+}

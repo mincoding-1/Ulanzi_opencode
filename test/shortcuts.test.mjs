@@ -63,7 +63,7 @@ test('manifest, OS/controllers, assets and four version fields match the release
   const runtime = JSON.parse(await readFile(resolve(folder, 'package.json')));
   const lock = JSON.parse(await readFile(resolve(folder, 'package-lock.json')));
   const versions = [manifest.Version, runtime.version, lock.version, lock.packages[''].version];
-  assert.deepEqual(versions, Array(4).fill('0.6.0'));
+  assert.deepEqual(versions, Array(4).fill('0.6.1'));
   for (const action of manifest.Actions) {
     assert.deepEqual(action.Controllers, ['Keypad']);
     assert.deepEqual(action.Devices, ['D200H']);

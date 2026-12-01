@@ -48,6 +48,8 @@
 
 독립 검토 후 사용자는 세션 고정/해제와 방문 기록 앞으로만 보류하고 현재 설정을 유지하는 **50개 통합본**을 승인했다. [변경 범위](../../workflow/work-items/06-pane-prompt-navigation/01_conception_attempt-002.md)에 따라 프롬프트 두 방향은 그대로다.
 
+0.6.0 전달 후 사용자 요청: 일반 이전/다음 탭 두 키만 `Ctrl+Shift+Tab` / `Ctrl+Tab`으로 되돌리는 [50개 후속 통합본](../../workflow/work-items/07-tab-key-restore/01_conception.md)을 정식 경로로 진행한다. 이전 ZIP과 나머지 키, 읽지 않은 탭 및 OpenCode/VS Code 설정은 그대로 둔다.
+
 - 목록 닫기는 작업 중단을 일으키지 않아야 한다. 현재 Windows 단축키 전송만으로는 열린 목록을 알 수 없으므로 무조건 `Esc`를 보내는 방식은 제외한다. 닫기 전용 경로의 가능성을 먼저 확인하고, 그 결과와 별개로 나머지 기본 버튼 후보를 검토한다.
 - 일상 조작 후보: 새 세션, 이전/다음 세션 탭, 마지막 메시지로 이동, 최근 모델 전환. 다이얼 선택·프롬프트 자동 전송·작업 중단은 이 묶음의 기본 후보에 넣지 않는다. VS Code가 키를 먼저 받는지 실제 통합 터미널에서 확인한다.
 - 0.1.0 종료 뒤 사용자 승인: 안전한 닫기가 가능할 때 포함하고, 불가능하면 나머지 다섯 버튼을 먼저 진행하는 방향. [OpenCode V2 기본 키](https://opencode.ai/docs/cli/keybinds)에는 세 목록 공통의 닫기 전용 키가 문서화되어 있지 않으며 `Escape`는 `session.interrupt`의 기본값이다. [TUI 플러그인 문서](https://opencode.ai/docs/build/plugins/cli)의 `ui.dialog.clear()`는 닫기 가능성을 보여 주지만 세 기본 목록만 닫는다는 보장은 확인하지 못했다. 그대로 보내는 `Esc`나 모든 대화상자를 닫는 호출은 채택하지 않는다.
